@@ -41,7 +41,7 @@
     "husky": "9.1.7",
     "lint-staged": "17.6.0",
     "tailwindcss": "4.3.5",
-    "vue-tsc": "3.3.14"
+    "vue-tsc": "3.4.1"
   },
   "lint-staged": {
     "*.{js,ts,vue}": "pnpm lint:fix"
