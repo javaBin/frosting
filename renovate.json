@@ -21,6 +21,46 @@
     {
       "matchPackageNames": ["typescript"],
       "allowedVersions": "<7.0.0"
+    },
+    {
+      "description": "Icon data only, no code",
+      "matchPackageNames": ["@iconify-json/**"],
+      "groupName": "iconify icons"
+    },
+    {
+      "description": "Framework packages that depend on each other; majors stay separate",
+      "matchPackageNames": [
+        "nuxt",
+        "@nuxt/**",
+        "!@nuxt/eslint",
+        "@artmizu/nuxt-prometheus",
+        "vue",
+        "vue-router",
+        "tailwindcss"
+      ],
+      "matchUpdateTypes": ["minor", "patch"],
+      "groupName": "nuxt and vue"
+    },
+    {
+      "description": "Lint, format and typecheck tooling, all exercised by pnpm check; majors stay separate",
+      "matchPackageNames": [
+        "eslint",
+        "eslint-config-prettier",
+        "eslint-plugin-prettier",
+        "@nuxt/eslint",
+        "prettier",
+        "typescript",
+        "vue-tsc",
+        "husky",
+        "lint-staged"
+      ],
+      "matchUpdateTypes": ["minor", "patch"],
+      "groupName": "code quality tooling"
+    },
+    {
+      "description": "Keep the Node.js runtime (Dockerfile, mise.toml) and its types together",
+      "matchPackageNames": ["node", "@types/node"],
+      "groupName": "node"
     }
   ],
   "customManagers": [
