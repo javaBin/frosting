@@ -36,7 +36,7 @@
     "vue-router": "5.7.7"
   },
   "devDependencies": {
-    "@types/node": "26.6.6",
+    "@types/node": "26.6.12",
     "debug": "4.4.3",
     "husky": "9.1.7",
     "lint-staged": "17.7.1",
