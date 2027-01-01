@@ -28,11 +28,11 @@
     "eslint": "10.17.0",
     "eslint-config-prettier": "10.1.8",
     "eslint-plugin-prettier": "5.5.7",
-    "nuxt": "4.6.4",
+    "nuxt": "4.7.1",
     "oidc-client-ts": "3.5.0",
     "prettier": "3.10.3",
     "typescript": "6.0.3",
-    "vue": "3.5.45",
+    "vue": "3.5.48",
     "vue-router": "5.7.7"
   },
   "devDependencies": {
